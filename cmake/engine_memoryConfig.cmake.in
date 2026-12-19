@@ -1,0 +1,5 @@
+@PACKAGE_INIT@
+
+include("${CMAKE_CURRENT_LIST_DIR}/engine_memoryTargets.cmake")
+
+check_required_components(engine_memory)
